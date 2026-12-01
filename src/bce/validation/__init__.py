@@ -1,3 +1,9 @@
-"""Blockchain integrity and validation rules engine."""
+"""Blockchain validation rules and tamper detection module."""
 
-__all__ = []
+from bce.validation.chain_validator import (
+    ChainValidator,
+    ValidationError,
+    ValidationResult,
+)
+
+__all__ = ["ChainValidator", "ValidationError", "ValidationResult"]

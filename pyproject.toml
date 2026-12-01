@@ -20,12 +20,17 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Topic :: Security :: Cryptography",
 ]
-dependencies = []
+dependencies = [
+    "cryptography>=42.0.0",
+]
 
 [project.optional-dependencies]
 dev = [
     "pytest>=8.0.0",
 ]
+
+[project.scripts]
+bce = "bce.application.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

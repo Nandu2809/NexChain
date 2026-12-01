@@ -47,11 +47,16 @@ class TestEnvironmentVerification(unittest.TestCase):
             "bce.validation",
             "bce.storage",
             "bce.application",
+            "bce.network",
         ]
         for subpkg in subpackages:
             with self.subTest(subpackage=subpkg):
                 mod = importlib.import_module(subpkg)
                 self.assertIsNotNone(mod, f"Subpackage {subpkg} could not be imported.")
+
+        from bce.storage import BlockchainDatabase, StorageError
+        self.assertIsNotNone(BlockchainDatabase)
+        self.assertIsNotNone(StorageError)
 
 
 if __name__ == "__main__":

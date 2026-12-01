@@ -1,12 +1,15 @@
 # Blockchain Core Engine (BCE) Dependencies
 #
 # Core runtime:
-# The core engine relies strictly on Python 3.12+ standard library:
+# The core engine relies primarily on Python 3.12+ standard library:
 # - hashlib (SHA-256 cryptographic hashing)
 # - dataclasses (domain entity modeling)
 # - json (deterministic canonical serialization)
-# - sqlite3 (future persistent storage)
+# - sqlite3 (persistent storage)
 # - typing (strict type annotations)
+#
+# Digital signature cryptography:
+cryptography>=42.0.0
 #
 # Optional development & testing dependencies:
 pytest>=8.0.0
